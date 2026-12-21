@@ -2,7 +2,7 @@
 
 💻 **Computer Engineering Student | AI Developer | Full-Stack Web & Java Developer**
 
-I’m a Computer Engineering undergrad at **Savitribai Phule Pune University (2024–2028)** who enjoys building **responsive web applications, Core Java software, and practical AI tools**. I work across frontend UI/UX, full-stack development, and applied AI workflows—focusing on clean code, real-world usability, and smooth user experiences.
+I’m a Computer Engineering undergrad at **Savitribai Phule Pune University (2024–2028)** who enjoys building **responsive web applications, Core Java software, and practical AI tools**. I work across frontend UI/UX, full-stack development, and applied AI workflows, focusing on clean code, real-world usability, and smooth user experiences.
 
 I enjoy taking projects from **idea → design → development → live launch**, whether shipping client websites, building full-stack features, or prototyping real-time AI apps under hackathon deadlines.
 
